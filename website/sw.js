@@ -1,10 +1,10 @@
-const CACHE_NAME = 'math-for-cs-v2';
+const CACHE_NAME = 'math-for-cs-v3';
 const PRECACHE_URLS = [
   "./",
   "./index.html",
   "./offline.html",
   "./manifest.json",
-  "./styles.css", "./course-theme.css", "./course-theme.js",
+  "./styles.css", "./course-theme.css", "./course-theme.js", "./course-sketch.webp", "./fonts/excalifont.woff2",
   "./main.js",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
