@@ -1,4 +1,4 @@
-const CACHE_NAME = 'math-for-cs-v3';
+const CACHE_NAME = 'math-for-cs-v4';
 const PRECACHE_URLS = [
   "./",
   "./index.html",
