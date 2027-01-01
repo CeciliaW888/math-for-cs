@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html data-course="maths" lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Math for Computer Science</title>
   <meta name="description" content="A 24-day self-study course built from MIT 6.1200J Mathematics for Computer Science: proofs, number theory, graphs, counting and probability.">
-  <meta name="theme-color" content="#c4825a">
+  <meta name="theme-color" content="#8fb8de">
 
   <!-- PWA -->
   <link rel="manifest" href="manifest.json">
@@ -22,7 +22,7 @@
   <!-- Chinese: add &family=Noto+Serif+SC:wght@400;600;700 to the URL above -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Geist:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  
 
   <!-- Framework CSS (for interactive module elements) -->
   <link rel="stylesheet" href="styles.css">
@@ -208,23 +208,26 @@
   </style>
 
   <script src="main.js" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="course-theme.css">
+  <script src="course-theme.js" defer></script>
 </head>
 <body>
 
 <!-- ── Tab Nav ── -->
 <nav class="tab-nav" aria-label="Course sections">
   <div class="tab-nav-inner">
-    <button class="tab-btn active" data-tab="modules"     id="tab-modules">📖 Learning Content</button>
-    <button class="tab-btn"        data-tab="diagrams"    id="tab-diagrams">🗺 Diagrams</button>
-    <button class="tab-btn"        data-tab="flashcards"  id="tab-flashcards">🃏 Flashcards</button>
-    <button class="tab-btn"        data-tab="quiz"        id="tab-quiz">✅ Quiz</button>
-    <button class="tab-btn"        data-tab="resources"   id="tab-resources">🔗 Resources</button>
+    <button class="tab-btn active" data-tab="modules"     id="tab-modules">Learning Content</button>
+    <button class="tab-btn"        data-tab="diagrams"    id="tab-diagrams">Diagrams</button>
+    <button class="tab-btn"        data-tab="flashcards"  id="tab-flashcards">Flashcards</button>
+    <button class="tab-btn"        data-tab="quiz"        id="tab-quiz">Quiz</button>
+    <button class="tab-btn"        data-tab="resources"   id="tab-resources">Resources</button>
   </div>
 </nav>
 
 <!-- ── Hero ── -->
-<div class="hero">
-  <div class="hero-emoji">∴</div>
+<div class="hero"><div class="hero-in"><div>
+  <a class="to-library" href="https://ceciliaw888.github.io/library/">Ceci’s library</a>
   <h1>Math for Computer Science</h1>
   <p class="hero-subtitle">24 days through proofs, number theory, graphs, counting and probability, built from MIT 6.1200J (Spring 2024).</p>
   <div class="hero-tags">
@@ -233,8 +236,10 @@
     <span class="hero-tag">Graphs</span>
     <span class="hero-tag">Probability</span>
   </div>
-  <button class="install-btn-hero" id="install-btn-hero">📲 Install App</button>
+  <button class="install-btn-hero" id="install-btn-hero">Install App</button>
 </div>
+<svg class="hero-art" viewBox="20 176 260 216" aria-hidden="true"><path d="M150,188L221.92849638705874,222.6389382289965" fill="none" stroke="#14233f" stroke-width="1.6" opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/><path d="M150,188L239.69336792072778,300.4719259239809" fill="none" stroke="#14233f" stroke-width="1.6" opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/><path d="M150,188L189.91730399881536,362.88913584702254" fill="none" stroke="#14233f" stroke-width="1.6" opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/><path d="M150,188L110.08269600118467,362.88913584702254" fill="none" stroke="#14233f" stroke-width="1.6" opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/><path d="M150,188L60.306632079272234,300.47192592398096" fill="none" stroke="#14233f" stroke-width="1.6" opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/><path d="M150,188L78.07150361294124,222.63893822899652" fill="none" stroke="#14233f" stroke-width="1.6" opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/><path d="M221.92849638705874,222.6389382289965L239.69336792072778,300.4719259239809" fill="none" stroke="#14233f" stroke-width="1.6" opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/><path d="M221.92849638705874,222.6389382289965L189.91730399881536,362.88913584702254" fill="none" stroke="#14233f" stroke-width="1.6" opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/><path d="M221.92849638705874,222.6389382289965L110.08269600118467,362.88913584702254" fill="none" stroke="#14233f" stroke-width="1.6" opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/><path d="M221.92849638705874,222.6389382289965L60.306632079272234,300.47192592398096" fill="none" stroke="#14233f" stroke-width="1.6" opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/><path d="M221.92849638705874,222.6389382289965L78.07150361294124,222.63893822899652" fill="none" stroke="#14233f" stroke-width="1.6" opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/><path d="M239.69336792072778,300.4719259239809L189.91730399881536,362.88913584702254" fill="none" stroke="#14233f" stroke-width="1.6" opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/><path d="M239.69336792072778,300.4719259239809L110.08269600118467,362.88913584702254" fill="none" stroke="#14233f" stroke-width="1.6" opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/><path d="M239.69336792072778,300.4719259239809L60.306632079272234,300.47192592398096" fill="none" stroke="#14233f" stroke-width="1.6" opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/><path d="M239.69336792072778,300.4719259239809L78.07150361294124,222.63893822899652" fill="none" stroke="#14233f" stroke-width="1.6" opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/><path d="M189.91730399881536,362.88913584702254L110.08269600118467,362.88913584702254" fill="none" stroke="#14233f" stroke-width="1.6" opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/><path d="M189.91730399881536,362.88913584702254L60.306632079272234,300.47192592398096" fill="none" stroke="#14233f" stroke-width="1.6" opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/><path d="M189.91730399881536,362.88913584702254L78.07150361294124,222.63893822899652" fill="none" stroke="#14233f" stroke-width="1.6" opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/><path d="M110.08269600118467,362.88913584702254L60.306632079272234,300.47192592398096" fill="none" stroke="#14233f" stroke-width="1.6" opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/><path d="M110.08269600118467,362.88913584702254L78.07150361294124,222.63893822899652" fill="none" stroke="#14233f" stroke-width="1.6" opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/><path d="M60.306632079272234,300.47192592398096L78.07150361294124,222.63893822899652" fill="none" stroke="#14233f" stroke-width="1.6" opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/><circle cx="150" cy="188" r="11" fill="#14233f" stroke="#14233f" stroke-width="2"/><circle cx="221.92849638705874" cy="222.6389382289965" r="11" fill="#fff" stroke="#14233f" stroke-width="2"/><circle cx="239.69336792072778" cy="300.4719259239809" r="11" fill="#fff" stroke="#14233f" stroke-width="2"/><circle cx="189.91730399881536" cy="362.88913584702254" r="11" fill="#14233f" stroke="#14233f" stroke-width="2"/><circle cx="110.08269600118467" cy="362.88913584702254" r="11" fill="#fff" stroke="#14233f" stroke-width="2"/><circle cx="60.306632079272234" cy="300.47192592398096" r="11" fill="#fff" stroke="#14233f" stroke-width="2"/><circle cx="78.07150361294124" cy="222.63893822899652" r="11" fill="#14233f" stroke="#14233f" stroke-width="2"/></svg>
+</div></div>
 
 <!-- ── Progress Card — donut ring + streak grid ── -->
 <div class="progress-card">
@@ -356,7 +361,7 @@ const DAY_COUNT     = 24;       /* integer, e.g. 21 */
 const MODULE_FILES  = ["modules/01-predicates-sets-proofs.html", "modules/02-contradiction-induction.html", "modules/03-casework-strong-induction.html", "modules/04-state-machines.html", "modules/05-sums.html", "modules/06-asymptotics.html", "modules/07-recurrences.html", "modules/08-divisibility.html", "modules/09-modular-arithmetic.html", "modules/10-cryptography.html", "modules/11-graphs-coloring.html", "modules/12-matching.html", "modules/13-connectivity-trees.html", "modules/14-digraphs-dags.html", "modules/15-relations-counting.html", "modules/16-counting-techniques.html", "modules/17-more-counting-techniques.html", "modules/18-probability.html", "modules/19-conditional-probability.html", "modules/20-independence.html", "modules/21-random-variables.html", "modules/22-expectation.html", "modules/23-expectation-variance.html", "modules/24-large-deviations.html"];    /* array of file paths, e.g. ['modules/01-intro.html', ...] */
 const MODULE_TITLES = ["Predicates, Sets, and Proofs", "Contradiction and Induction", "Casework and Strong Induction", "State Machines", "Sums", "Asymptotics", "Recurrences", "Divisibility", "Modular Arithmetic", "Cryptography", "Graphs and Coloring", "Matching", "Connectivity and Trees", "Digraphs and DAGs", "Relations and Counting", "Counting Techniques", "More Counting Techniques", "Probability", "Conditional Probability", "Independence", "Random Variables", "Expectation", "Expectation and Variance", "Large Deviations: Chebyshev and Chernoff Bounds, Wrap Up"];   /* array of day title strings, e.g. ['What is an AI Agent?', ...] */
 const MODULE_TYPES  = ["foundations", "foundations", "foundations", "concepts", "concepts", "concepts", "concepts", "foundations", "concepts", "advanced", "foundations", "concepts", "concepts", "concepts", "foundations", "concepts", "concepts", "foundations", "concepts", "concepts", "concepts", "concepts", "advanced", "advanced"];    /* array of type strings per day: 'foundations'|'concepts'|'advanced'|'project'|'review' */
-const WEEK_NAMES    = ["Week 1 · Proofs, Sums & Growth", "Week 2 · Number Theory & Graphs", "Week 3 · Counting & Probability", "Week 4 · Expectation & Deviations"];      /* array of week headings, e.g. ['🧠 Week 1: Foundations', ...] */
+const WEEK_NAMES    = ["Week 1 · Proofs, Sums & Growth", "Week 2 · Number Theory & Graphs", "Week 3 · Counting & Probability", "Week 4 · Expectation & Deviations"];      /* array of week headings, e.g. ['Week 1: Foundations', ...] */
 const WEEK_RANGES   = [[0, 6], [7, 13], [14, 20], [21, 23]];     /* array of [startIdx, endIdx] pairs (0-based), e.g. [[0,6],[7,13],[14,20]] */
 const DIAGRAM_FILES = ["diagrams/01-predicates-sets-proofs.svg", "diagrams/02-contradiction-induction.svg", "diagrams/03-casework-strong-induction.svg", "diagrams/04-state-machines.svg", "diagrams/05-sums.svg", "diagrams/06-asymptotics.svg", "diagrams/07-recurrences.svg", "diagrams/08-divisibility.svg", "diagrams/09-modular-arithmetic.svg", "diagrams/10-cryptography.svg", "diagrams/11-graphs-coloring.svg", "diagrams/12-matching.svg", "diagrams/13-connectivity-trees.svg", "diagrams/14-digraphs-dags.svg", "diagrams/15-relations-counting.svg", "diagrams/16-counting-techniques.svg", "diagrams/17-more-counting-techniques.svg", "diagrams/18-probability.svg", "diagrams/19-conditional-probability.svg", "diagrams/20-independence.svg", "diagrams/21-random-variables.svg", "diagrams/22-expectation.svg", "diagrams/23-expectation-variance.svg", "diagrams/24-large-deviations.svg"];   /* array of SVG paths, e.g. ['diagrams/overview.svg'] or [] */
 const STORAGE_KEY   = 'course-math-for-cs-progress'; /* unique string, e.g. 'course-ai-agents-progress' */
