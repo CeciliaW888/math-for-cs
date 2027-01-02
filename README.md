@@ -1,10 +1,14 @@
-# Math for Computer Science
+<p align="center">
+  <a href="https://ceciliaw888.github.io/math-for-cs/"><img src="assets/readme/header.webp" width="100%" alt="Math for Computer Science: the course home page"></a>
+</p>
 
 > A 24-day self-study course through proofs, number theory, graphs, counting and probability, built from MIT 6.1200J (Spring 2024).
 
-[![PWA Ready](https://img.shields.io/badge/PWA-Ready-c4825a)](https://ceciliaw888.github.io/math-for-cs/)
-[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](./LICENSE)
-[![Days](https://img.shields.io/badge/Course-24_Days-blue.svg)](#course-outline)
+### **[Open the course →](https://ceciliaw888.github.io/math-for-cs/)**
+
+```text
+https://ceciliaw888.github.io/math-for-cs/
+```
 
 ## About This Course
 
@@ -72,7 +76,7 @@ By the end of this course, you will be able to:
 | 23 | Expectation and Variance | [day-23-expectation-variance.md](week-04/day-23-expectation-variance.md) | [Lecture 23](https://www.youtube.com/watch?v=047B4UrEaNw) |
 | 24 | Large Deviations: Chebyshev and Chernoff Bounds, Wrap Up | [day-24-large-deviations.md](week-04/day-24-large-deviations.md) | [Lecture 24](https://www.youtube.com/watch?v=7FOFBqw1gMs) |
 
-## 🚀 Get Started
+## Get Started
 
 ### Learn Online
 
@@ -105,7 +109,7 @@ python -m http.server 8000
 2. Click the "Install" icon in the address bar, or the **📲 Install App** button on the page
 3. Open it from your desktop or home screen. Lessons you've opened work offline.
 
-## 📦 Repo Structure
+## Repo Structure
 
 ```
 math-for-cs/
